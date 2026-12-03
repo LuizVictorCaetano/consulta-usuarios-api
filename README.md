@@ -28,7 +28,7 @@ O objetivo foi praticar o consumo de APIs e a manipulação de dados utilizando 
 **1. Clone o repositório:**
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone (https://github.com/LuizVictorCaetano/consulta-usuarios-api)
 ```
 
 **2. Instale a biblioteca Requests:**
